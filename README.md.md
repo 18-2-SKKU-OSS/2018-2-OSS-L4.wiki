@@ -10,11 +10,11 @@
 [![Python](https://img.shields.io/badge/python-3.5%2C%203.6-blue.svg?style=flat-square)](https://www.python.org/downloads/)
 [![Discord](https://discordapp.com/api/guilds/129489631539494912/widget.png?style=shield)](https://discord.gg/bots)
 
-MusicBot은 [Python](https://www.python.org "Python homepage") 3.5+로 짜여진 디스코드 음악 봇입니다. [discord.py](https://github.com/Rapptz/discord.py)라이브러리를 사용합니다. It plays requested songs, from YouTube and other services, into a Discord server (or multiple servers) and if the queue becomes empty it will play through a list of existing songs, if configured to do so. The bot features a permissions system allowing owners to restrict commands to certain people. As well as playing songs, MusicBot is capable of streaming live media into a voice channel (experimental).
+MusicBot은 [Python](https://www.python.org "Python homepage") 3.5+로 짜여진 디스코드 음악 봇입니다. [discord.py](https://github.com/Rapptz/discord.py)라이브러리를 사용합니다. 이 봇은 하나 이상의 디스코드 서버에 유튜브나 기타 플랫폼에서 요청받은 음악을 재생합니다. 만약 요청 큐가 비었다면 재생 리스트에서 음악을 재생하게 설정할 수 있습니다. 봇의 소유자는 봇이 특정 사람의 명령어만 받아들이게 제한할 수 있습니다. MusicBot은 음악 재생뿐만 아니라 라이브 미디어를 음성 채널로 스트리밍 할 수 있습니다. 이는 아직 미완성된 기능입니다.
 
 ![Main](https://i.imgur.com/EZljY52.png)
 
-## Setup
+## 설정
 Setting up the MusicBot is relatively painless - just follow one of the [guides](https://just-some-bots.github.io/MusicBot/) we have created for you. After that, you can begin to configure your bot to ensure that it can connect to Discord.
 
 The main configuration file is `config/options.ini`, but is not included. Simply make a copy of `example_options.ini` and rename to `options.ini`. See `example_options.ini` for more information on how to configure it.
