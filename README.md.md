@@ -3,6 +3,7 @@
 **이 브랜치는...**
 
 이 Musicbot의 브랜치는 `rewrite` 버전의 discord.py 라이브러리와만 호환 가능합니다. 해당 라이브러리는 `python3 -m pip install -U git+https://github.com/Rapptz/discord.py@rewrite#egg=discord.py[voice]`로 설치 가능합니다. 또한 `requirements.txt`의 목록을 dependency로 가지고 있습니다. 이것들은 bot을 설치할 때 `update.py`를 실행하면 자동으로 설치됩니다.
+
 ---
 
 [![GitHub release](https://img.shields.io/github/release/Just-Some-Bots/MusicBot.svg?style=flat-square)](https://just-some-bots.github.io/MusicBot/)
