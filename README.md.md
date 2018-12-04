@@ -15,15 +15,15 @@ MusicBot은 [Python](https://www.python.org "Python homepage") 3.5+로 짜여진
 ![Main](https://i.imgur.com/EZljY52.png)
 
 ## 설정
-Setting up the MusicBot is relatively painless - just follow one of the [guides](https://just-some-bots.github.io/MusicBot/) we have created for you. After that, you can begin to configure your bot to ensure that it can connect to Discord.
+MusicBot을 설치하는 것은 굉장히 쉽습니다. 우리가 준비한 이 [가이드](https://just-some-bots.github.io/MusicBot/)만 따라하면 됩니다. 가이드를 따라 한 뒤에, 디스코드에 봇을 연결하기 위한 설정을 시작하면 됩니다.
 
-The main configuration file is `config/options.ini`, but is not included. Simply make a copy of `example_options.ini` and rename to `options.ini`. See `example_options.ini` for more information on how to configure it.
+가장 중요한 설정 파일은 `config/options.ini`이지만 레포지토리에 포함되어 있지 않습니다. Simply make a copy of `example_options.ini`의 이름을 `options.ini`로 바꾸세요. `example_options.ini` 에 설정을 하기 위한 더 많은 정보들이 적혀져 있습니다.
 
-### Commands
+### 명령어들
 
-There are many commands that can be used with the bot. Most notably, the `play <url>` command (preceded by your command prefix) will download, process, and play a song from YouTube or a similar site. A full list of commands are available [here](https://just-some-bots.github.io/MusicBot/using/commands/ "Commands").
+봇을 위해 굉장히 많은 명령어들이 있습니다. 가장 중요한 명령어는 `play <url>` 입니다(preceded by your command prefix). 이 명령어는 유튜브나 다른 플랫폼에서 음악을 다운로드하고 플레이합니다. 모든 명령어를 보려면 [여기](https://just-some-bots.github.io/MusicBot/using/commands/ "Commands")를 클릭하세요.
 
-### Further reading
+### 추가적인 문서
 
 * [Support Discord server](https://discord.gg/bots)
 * [Project license](LICENSE)
