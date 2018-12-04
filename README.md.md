@@ -17,7 +17,7 @@ MusicBot은 [Python](https://www.python.org "Python homepage") 3.5+로 짜여진
 ## 설정
 MusicBot을 설치하는 것은 굉장히 쉽습니다. 우리가 준비한 이 [가이드](https://just-some-bots.github.io/MusicBot/)만 따라하면 됩니다. 가이드를 따라 한 뒤에, 디스코드에 봇을 연결하기 위한 설정을 시작하면 됩니다.
 
-가장 중요한 설정 파일은 `config/options.ini`이지만 레포지토리에 포함되어 있지 않습니다. Simply make a copy of `example_options.ini`의 이름을 `options.ini`로 바꾸세요. `example_options.ini` 에 설정을 하기 위한 더 많은 정보들이 적혀져 있습니다.
+가장 중요한 설정 파일은 `config/options.ini`이지만 이 파일은 레포지토리에 포함되어 있지 않습니다. `example_options.ini`의 이름을 `options.ini`로 바꾸세요. `example_options.ini` 에 설정을 위한 더 많은 정보들이 적혀져 있습니다.
 
 ### 명령어들
 
