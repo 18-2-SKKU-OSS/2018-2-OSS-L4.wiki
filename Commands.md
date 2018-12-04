@@ -10,27 +10,24 @@
 * `!search [service] [#] <query>` - Searches a specific service (default: YT) for a query and returns the first few results (default: 3, limit: 10). The user can then select from the results if they want to add any to the queue.
 * `!shuffle` - 재생 목록을 섞습니다.
 * `!clear` - 재생 목록을 초기화합니다.
-* `!pause` - Pauses the current media.
-* `!resume` - Resumes the current media
-* `!volume [number]` - Sets the volume of the bot for everyone. Should be a number between 1 and 100. Can be relative (e.g +10 to add 10 to current volume). If no parameter is given, it will display the current volume.
-* `!summon` - Connects the bot to your current voice channel, if it has permission.
+* `!pause` - 현재 음악을 일시정지합니다.
+* `!resume` - 현재 음악을 다시 재생합니다.
+* `!volume [number]` - 봇의 볼륨을 세팅합니다. number는 1부터 100까지 선택할 수 있습니다. 상대적인 숫자(예를 들어, +10) 도 입력 가능하며 현재 볼륨에 해당 숫자를 더하거나 뺀 수치로 변경됩니다. 파라미터가 없으면 현재 볼륨을 표시합니다.
+* `!summon` - 봇을 현재 보이스 채널에 연결시킵니다. 이 명령어를 실행하려면 권한이 있어야 합니다.
 * `!clean <number>` - Searches through the number of messages given and deletes those that were sent by the bot, effectively cleaning the channel. If the bot has Manage Messages on the server, it will delete user command messages too, like !play.
 * `!blacklist <status> <@user1>... `- Add or remove users from the blacklist. Blacklisted users cannot use any bot commands. This overrides any permissions settings set in the permissions file. The owner cannot be blacklisted. Multiple users can be specified in the command. Users must be @mentioned. Status should be either +, -, add, or remove.
-DEPRECATED !id [@user] - Prints the user’s ID in the chat, or prints the ID of the specified user. User must be @mentioned if not yourself.
-## DEPRECATED
-* `!listids` - Sends a message to the user with a list of all of the IDs on the server, so that permissions and such can be configured.
-* `!perms` - Sends a message to the user with their bot permissions.
-* `!stream <url>` - Streams a URL. This can be a Twitch, YouTube, etc livestream, or a radio stream. This feature of the bot is experimental and may have some issues.
-* `!save` - Saves the current song to the autoplaylist.
-* `!karaoke` - Enables karaoke mode in a server. During karaoke mode, only users with the BypassKaraokeMode permission can queue music.
-## 관리자용
+* `!perms` - 유저에게 봇의 권한을 포함한 메세지를 보냅니다.
+* `!stream <url>` - URL을 스트리밍합니다. URL은 트위치나 유튜브 등의 라이브 스트리밍 사이트가 될 수 있습니다. 이 명령어는 실험중임으로 약간의 문제가 있을 수 있습니다.
+* `!save` - 현재 음악을 오토 플레이 리스트에 저장합니다.
+* `!karaoke` - 서버에서 karaoke 모드를 킵니다. karaoke 모드 중에는 `BypassKaraokeMode` 권한을 가진 유저만이 음악을 플레이 할 수 있습니다.
+## 관리
 * `!joinserver` - Provides the URL that can be used to add the bot to another server. This command is always restricted to the owner of the bot.
 * `!pldump <playlist>` - Collects URLs from a YouTube playlist or Soundcloud set and dumps them into a text file that can be copied into the autoplaylist.
 * `!setavatar [url]` - Changes the bot’s avatar to the specified URL or uploaded image. A URL does not need to be specified if an image is uploaded with the command as the message (comment).
 * `!setname <name>` - Changes the bot’s Discord username (not nickname). Discord limits these changes to 2/hr.
-* `!setnick <nick>` - Changes the bot’s nickname on a server, if it has permission to do so.
-* `!disconnect` - Disconnects the bot from the voice channel.
-* `!restart` - Restarts the bot.
+* `!setnick <nick>` - 서버에서의 봇의 닉네임을 바꿉니다. 이 명령어를 실행하기 위해 권한이 필요합니다.
+* `!disconnect` - 보이스 채널로부터 봇을 추방시킵니다.
+* `!restart` - 봇을 재시작합니다.
 * `!shutdown` - Shuts down the bot and terminates the process.
 * `!option <option> <y/n>` - Changes a config option without restarting the bot for the current session. Run !help option for info.
 * `!remove <number>` - Removes a song from the queue by its numbered position. Use !queue to find out song positions.
