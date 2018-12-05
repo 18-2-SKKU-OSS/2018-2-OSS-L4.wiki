@@ -1,5 +1,5 @@
 # Commands
-이 문서는 MusicBot에 사용되는 명령어를 설명해놓았습니다. Private message로 MusicBot에게 명령어를 보내면 정상적으로 작동하지 않습니다. 모든 명령어는 사용자가 설정한 문자로 시작합니다. 이 페이지는 해당 문자가 기본 설정인 !라고 가정하고 설명하고 있습니다. 반드시 필요한 파라미터는 <와 >로 감싸여 있고 선택적인 파라미터는 [와 ]로 감싸여져 있습니다.
+이 문서는 MusicBot에 사용되는 명령어를 설명해놓았습니다. Private message로 MusicBot에게 명령어를 보내면 정상적으로 작동하지 않습니다. 모든 명령어는 사용자가 설정한 문자로 시작합니다. 이 페이지는 해당 문자가 기본 설정인 !라고 가정하고 설명하고 있습니다. 반드시 필요한 파라미터는 `<>` 로 감싸여 있고 선택적인 파라미터는 `[]`로 감싸여져 있습니다.
 
 ## 기본
 * `!help [command]` - 명령어의 목록이나 특정 명령어의 정보를 출력합니다.
@@ -24,13 +24,13 @@
 * `!joinserver` - Provides the URL that can be used to add the bot to another server. This command is always restricted to the owner of the bot.
 * `!pldump <playlist>` - Collects URLs from a YouTube playlist or Soundcloud set and dumps them into a text file that can be copied into the autoplaylist.
 * `!setavatar [url]` - Changes the bot’s avatar to the specified URL or uploaded image. A URL does not need to be specified if an image is uploaded with the command as the message (comment).
-* `!setname <name>` - Changes the bot’s Discord username (not nickname). Discord limits these changes to 2/hr.
+* `!setname <name>` - 봇의 디스코드 이름을 바꿉니다.(닉네임을 바꾸지는 않습니다).디스코드는 이 변경을 2시간에 한번으로 제한해 놨습니다.
 * `!setnick <nick>` - 서버에서의 봇의 닉네임을 바꿉니다. 이 명령어를 실행하기 위해 권한이 필요합니다.
 * `!disconnect` - 보이스 채널로부터 봇을 추방시킵니다.
 * `!restart` - 봇을 재시작합니다.
-* `!shutdown` - Shuts down the bot and terminates the process.
-* `!option <option> <y/n>` - Changes a config option without restarting the bot for the current session. Run !help option for info.
-* `!remove <number>` - Removes a song from the queue by its numbered position. Use !queue to find out song positions.
+* `!shutdown` - 봇을 종료합니다.
+* `!option <option> <y/n>` - 봇을 종료하지 않고 설정 옵션을 변경합니다. 자세한 정보는 `!help`를 입력해서 볼 수 있습니다.
+* `!remove <number>` - `number`위치에 있는 음악을 재생목록에서 제거합니다. 음악의 위치는 `!queue`를 입력하여 볼 수 있습니다.
 ## 개발자
 These commands are intended for people who know how Python works and/or developers of the bot. As such, they are restricted behind additional permissions that must be granted in the options file. Please do not run any of these commands unless you are absolutely sure that you are aware what you are doing and the potential consequences, as they can be very dangerous.
 
