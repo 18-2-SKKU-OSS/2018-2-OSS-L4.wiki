@@ -3,11 +3,11 @@
 
 ## 기본
 * `!help [command]` - 명령어의 목록이나 특정 명령어의 정보를 출력합니다.
-* `!play <URL/query>` - 음악을 특정한 URL이나 쿼리의 결과로부터 플레이합니다? Plays audio from a specific URL or searches for a query on YouTube and queues the first result.
+* `!play <URL/query>` - 특정한 URL에서 음악을 재생하거나 YouTube에서 검색어를 검색하고 첫 번째 결과를 대기열에 넣습니다.
 * `!queue` - 재생 목록을 표시합니다.
 * `!np` - 현재 재생중인 음악을 표시합니다.
 * `!skip` - 현재 재생중인 음악을 스킵할 지 투표합니다. 필요한 찬성 비율은 config 파일에서 설정할 수 있습니다. 봇의 주인은 `!skip f`로 즉시 스킵할 수 있습니다.
-* `!search [service] [#] <query>` - Searches a specific service (default: YT) for a query and returns the first few results (default: 3, limit: 10). The user can then select from the results if they want to add any to the queue.
+* `!search [service] [#] <query>` - `<query>`에 대해 특정 서비스 (기본값 : YT)를 검색하고 처음 몇 개의 결과를 반환합니다.(기본값은 3개이고 최대 10개의 결과까지 반환합니다) 그 후 유저는 결과값의 일부를 큐에 추가할 수 있습니다.
 * `!shuffle` - 재생 목록을 섞습니다.
 * `!clear` - 재생 목록을 초기화합니다.
 * `!pause` - 현재 음악을 일시정지합니다.
