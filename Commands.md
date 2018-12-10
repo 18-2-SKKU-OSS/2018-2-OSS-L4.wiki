@@ -14,16 +14,16 @@
 * `!resume` - 현재 음악을 다시 재생합니다.
 * `!volume [number]` - 봇의 볼륨을 세팅합니다. number는 1부터 100까지 선택할 수 있습니다. 상대적인 숫자(예를 들어, +10) 도 입력 가능하며 현재 볼륨에 해당 숫자를 더하거나 뺀 수치로 변경됩니다. 파라미터가 없으면 현재 볼륨을 표시합니다.
 * `!summon` - 봇을 현재 보이스 채널에 연결시킵니다. 이 명령어를 실행하려면 권한이 있어야 합니다.
-* `!clean <number>` - Searches through the number of messages given and deletes those that were sent by the bot, effectively cleaning the channel. If the bot has Manage Messages on the server, it will delete user command messages too, like !play.
-* `!blacklist <status> <@user1>... `- Add or remove users from the blacklist. Blacklisted users cannot use any bot commands. This overrides any permissions settings set in the permissions file. The owner cannot be blacklisted. Multiple users can be specified in the command. Users must be @mentioned. Status should be either +, -, add, or remove.
+* `!clean <number>` - `number`만큼 봇이 보낸 메시지를 삭제하여 효과적으로 채널을 정리합니다. 봇에 서버에서 메시지 관리가 있으면`! play`와 같은 사용자 명령 메시지도 삭제됩니다.
+* `!blacklist <status> <@user1>... `- 블랙리스트에 유저를 추가하거나 제거합니다. 블랙리스트에 있는 사용자는 봇을 컨트롤 할 수 없습니다. 사용 권한 파일에 설정된 권한은 무시됩니다. 소유자는 블랙리스트에 올릴 수 없으며 명령에 여러 사용자를 지정할 수 있습니다. 사용자는 `@유저네임` 형식으로 지정되어야 합니다, 상태는 `+`,`-`,`add`,`remove`가 될 수 있습니다.
 * `!perms` - 유저에게 봇의 권한을 포함한 메세지를 보냅니다.
 * `!stream <url>` - URL을 스트리밍합니다. URL은 트위치나 유튜브 등의 라이브 스트리밍 사이트가 될 수 있습니다. 이 명령어는 실험중임으로 약간의 문제가 있을 수 있습니다.
 * `!save` - 현재 음악을 오토 플레이 리스트에 저장합니다.
 * `!karaoke` - 서버에서 karaoke 모드를 킵니다. karaoke 모드 중에는 `BypassKaraokeMode` 권한을 가진 유저만이 음악을 플레이 할 수 있습니다.
 ## 관리
-* `!joinserver` - Provides the URL that can be used to add the bot to another server. This command is always restricted to the owner of the bot.
-* `!pldump <playlist>` - Collects URLs from a YouTube playlist or Soundcloud set and dumps them into a text file that can be copied into the autoplaylist.
-* `!setavatar [url]` - Changes the bot’s avatar to the specified URL or uploaded image. A URL does not need to be specified if an image is uploaded with the command as the message (comment).
+* `!joinserver` - 다른 서버에 봇을 추가하는 데 사용할 수있는 URL을 생성합니다. 이 명령은 봇의 소유자만 사용 가능합니다.
+* `!pldump <playlist>` - YouTube 재생 목록 또는 Soundcloud 세트에서 URL을 수집하여 자동 재생 목록에 복사 할 수있는 텍스트 파일로 덤프합니다.
+* `!setavatar [url]` - 봇의 아바타를 지정된 URL 또는 업로드 된 이미지로 변경합니다. 명령을 메시지 (주석)로 사용하여 이미지를 업로드하는 경우 URL을 지정할 필요가 없습니다.
 * `!setname <name>` - 봇의 디스코드 이름을 바꿉니다.(닉네임을 바꾸지는 않습니다).디스코드는 이 변경을 2시간에 한번으로 제한해 놨습니다.
 * `!setnick <nick>` - 서버에서의 봇의 닉네임을 바꿉니다. 이 명령어를 실행하기 위해 권한이 필요합니다.
 * `!disconnect` - 보이스 채널로부터 봇을 추방시킵니다.
@@ -32,7 +32,7 @@
 * `!option <option> <y/n>` - 봇을 종료하지 않고 설정 옵션을 변경합니다. 자세한 정보는 `!help`를 입력해서 볼 수 있습니다.
 * `!remove <number>` - `number`위치에 있는 음악을 재생목록에서 제거합니다. 음악의 위치는 `!queue`를 입력하여 볼 수 있습니다.
 ## 개발자
-These commands are intended for people who know how Python works and/or developers of the bot. As such, they are restricted behind additional permissions that must be granted in the options file. Please do not run any of these commands unless you are absolutely sure that you are aware what you are doing and the potential consequences, as they can be very dangerous.
+이 명령은 파이썬이 어떻게 작동하는지 알고 있는 사람과 봇 개발자를 위한 것입니다. 따라서 이 명령어를 사용하기 위해서는 옵션 파일에서 추가 권한을 부여해야 합니다. 매우 위험할 수 있으므로 수행중인 작업과 잠재적인 결과를 확신하지 않는 한 이 명령을 실행하지 마십시오.
 
 * `!breakpoint` - 디버깅 breakpoint를 활성화합니다.
 * `!objgraph [func]` - 오브젝트 그래프를 리턴합니다.
