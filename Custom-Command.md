@@ -23,7 +23,14 @@
 >* cmd_option=옵션<br>
 >* cmd_queue=재생목록<br>
 
-# 2. 에러 핸들링 코드
+# 2. run 스크립트 실행
+
+기존의 뮤직봇을 실행할때와 똑같이 `run.bat` 또는 `run.sh`를 실행합니다. 그렇면 해당 스크립트 파일이 `custom.py`를 실행시킨 후 `run.py`를 실행하게 됩니다. 그러면 뮤직 봇이 실행됩니다. **커스텀된 명령어를 가지고요!**
+
+# 3. custom.py 작동 원리
+상세한 코드 설명이 궁금하신 분들은 아래 항목을 읽어 주세요.
+
+## 1. 에러 핸들링 코드
 모든 코드는 `custom.py` 파일에서 작성합니다. 작성된 커스텀 명령어 파일인 `custom_command.txt`를 먼저 불러읽어야 한다. 이 때 error 체크를 위한 코드가 필요한 데 이것이 에러 핸들링입니다. 필요한 모듈은 `os`, `fileinput`, `sys` 등이며, 이는 뮤직봇 프로젝트의 기본 모듈이기도 합니다.
 ```
 import os
@@ -42,7 +49,7 @@ if not os.path.isfile(filepath + filename):
     exit(1)
 ```
 
-# 3. 텍스트 파일 읽기
+## 2. 텍스트 파일 읽기
 에러가 없다면 정상적으로 작성된 커스텀 명령어 txt파일을 읽어들입니다.
 ```
 #configparser cannot read international characters. code write required
@@ -66,7 +73,7 @@ def clearwrite(file,string):
     file.truncate(0)
     file.write(string)
 ```
-# 4. 백업 생성
+## 3. 백업 생성
 코드 변경 과정에서 일어날 수 있는 코드 손상에 대비하기 위해 백업 파일을 생성합니다. 먼저 마크되었는지 확인하고 `bot.py가 수정되었다면 백업으로부터 복원하고 아니라면 백업파일을 생성합니다.
 ```
 #check if makred
@@ -85,7 +92,7 @@ else:
 f_botpy.close()
 f_backup.close()
 ```
-# 5. `bot.py` 수정
+## 4. `bot.py` 수정
 `bot.py`를 수정하고 마크하여 최종적으로 사용자가 정한 커스텀 명령어가 원래의 명령어처럼 수행되게 합니다.
 ```
 #modify and mark bot.py
